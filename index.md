@@ -13,7 +13,7 @@ Avec cette sélection, vous n'aurez pas à changer vos habitudes : **vous pourre
 
 Si vous avez un ordinateur aujourd'hui, c'est sans aucun doute pour aller sur Internet. Voici donc une sélection de logiciels et d'extensions pour rester en sécurité et en profiter !
 
-*En plus, Firefox peut lire, modifier et imprimer vos PDF sans soucis : plus besoin d'Adobe Acrobat ou autres!*
+*En plus, Firefox peut lire, modifier et imprimer vos PDF sans soucis : plus besoin d'Adobe Acrobat ou autres lecteurs pdf!*
 
 <article class="framalibre-notice">
     <div>
